@@ -50,3 +50,8 @@ block new RSI-X candidate execution.
 ## CAIN-42 evidence provenance
 
 See the [D016–D021 registry example](docs/d016-d021-evidence-registry.md) for digest separation, public projections and preservation of failed gates. ClawX is a prototype, not an independent auditor or production trust service.
+
+
+## CAIN-42 ecosystem and public evidence
+
+[Three-site evidence archive](https://github.com/cainstudio/cain-42-public-evidence/tree/main/ecosystem). This repository is a local evidence registry prototype. The ecosystem archive separately identifies public site snapshots, exact mirrored files and link-only records.
