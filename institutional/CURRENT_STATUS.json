@@ -1,0 +1,16 @@
+{
+  "schema": "firme.institutional-status.v1",
+  "as_of": "2027-01-01",
+  "agi": "NOT_ESTABLISHED",
+  "rsi": "EXPERIMENTAL",
+  "sustained_second_order_rsi": "NOT_ESTABLISHED",
+  "independent_scientific_replication_class_e": "OPEN",
+  "governed_execution_level": 3,
+  "independent_governed_execution_level_4": "NOT_ACHIEVED",
+  "clawx": "LOCALLY_VERIFIED_PROTOTYPE",
+  "mcpgate": "LOCALLY_VERIFIED_SINGLE_OPERATION_FIXTURE",
+  "proofloop_integration": "ARTIFACT_ADAPTER_ONLY",
+  "grsi": "DRAFT",
+  "new_candidate_execution": "BLOCKED",
+  "blockers": ["D6", "D7-R1", "D8"]
+}

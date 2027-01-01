@@ -1,0 +1,12 @@
+{
+  "schema": "firme.rsix.protocol.v1",
+  "status": "draft-not-enrolled",
+  "execution_authorized": false,
+  "gates": ["D6", "D7-R1", "D8", "explicit-authority"],
+  "experimental_unit": "paired held-out task-family by independently allocated seed",
+  "fixed_before_enrollment": ["task digests", "evaluator digest and authority", "paired seeds", "sample size from power calculation", "metric scale", "total compute budget", "candidate representation", "acceptance rule"],
+  "metric": "independently verified downstream improvement per unit of compute across held-out task families and successive generations",
+  "budget_includes": ["proposal generation", "rejections", "proxy evaluations", "independent evaluation", "simulation", "adaptation overhead"],
+  "analyses": ["paired effects with uncertainty", "Holm correction for planned contrasts", "blinded evaluator", "task-family transfer", "regression and failure retention"],
+  "missing_run_policy": "retain in intention-to-treat record; no post-hoc exclusions or budget resets"
+}

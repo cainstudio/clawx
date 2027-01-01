@@ -1,0 +1,7 @@
+{
+  "schema": "firme.experiment-registry.v1",
+  "historical_evidence": "https://github.com/cainstudio/cain-42-public-evidence/blob/488458870c2714f6744527b417150028716df292/evidence/2027-01-01-research-and-engineering.md",
+  "new_candidate_experiments": [],
+  "new_work": [{"id": "CLAWX-D004-PROJECTION", "classification": "LOCAL_DATA_FIXTURE", "result": "PASS", "inputs": "../examples/d004/SHA256SUMS"}],
+  "planned": [{"id": "RSIX-MATCHED", "status": "DRAFT_NOT_ENROLLED", "spec": "../standards/RSIX-PROTOCOL.json"}]
+}

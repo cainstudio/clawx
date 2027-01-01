@@ -1,0 +1,11 @@
+{
+  "schema": "firme.limitations.v1",
+  "items": [
+    {"id": "D6", "status": "BLOCKED", "requirement": "Approved clean source and independently qualified trusted host"},
+    {"id": "D7-R1", "status": "PARTIAL_BLOCKED", "requirement": "Search coverage, release review and independent verification"},
+    {"id": "D8", "status": "BLOCKED", "requirement": "Prior dependencies, explicit authorization and independent evaluation"},
+    {"id": "LEVEL4", "status": "NOT_ACHIEVED", "requirement": "Separate administration, externally delivered pins, independent evaluator and checkpoint"},
+    {"id": "CLAWX-SERVICE", "status": "NOT_IMPLEMENTED", "requirement": "Tenant isolation, registry signing and revocation, authenticated API and operational recovery"},
+    {"id": "GRSI", "status": "DRAFT", "requirement": "Independent review, conformance, and demonstrated external adoption"}
+  ]
+}

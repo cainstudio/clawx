@@ -1,0 +1,1 @@
+{"decision":"allow","policy_sha256":"4f5cf345d808bab1176d4b6f716852d6067d2ab297bb148f64f4f6ad88a1e713","request_sha256":"bc4f00cbef9687e46b2411642620e08f2c4bacd379097fe2f192978e90e7af28","rule":"fixed-protocol-demo","schema":"firme.phase1.policy-decision.v1"}

@@ -1,0 +1,18 @@
+{
+  "schema": "firme.competitive-research.v1",
+  "last_review": "2027-01-01",
+  "independent_evidence_scope": "No exact-run unaffiliated reproduction was verified in this desk review; absence here does not prove none exists.",
+  "entries": [
+    {"name": "AIDE²", "date": "2026-09", "primary": "https://arxiv.org/abs/2609.26457v1", "reported": "Seven accepted harness changes and held-out gains; stronger improver test inconclusive", "compute": "Eight-day run; cross-system compute unknown", "lesson": "Power outer-loop inference separately"},
+    {"name": "AlphaEvolve", "date": "2025-06", "primary": "https://arxiv.org/abs/2506.13131", "reported": "Evolutionary LLM proposals and scoring for math and engineering", "compute": "Full managed budget unknown", "lesson": "Publish verifier separately from discovery"},
+    {"name": "ShinkaEvolve", "date": "2025-09", "primary": "https://arxiv.org/abs/2509.19349", "reported": "Novelty-aware selection; circle packing with 150 evaluations", "compute": "Evaluations, not total compute", "lesson": "Ablate novelty at matched inclusive budget"},
+    {"name": "Darwin Gödel Machine", "date": "2025-05", "primary": "https://arxiv.org/abs/2505.22954v3", "reported": "Archive of self-editing coding agents and improved author-run benchmark scores", "compute": "Matched total budget not verified", "lesson": "Separate archive diversity, authority and transfer"},
+    {"name": "OpenEvolve", "date": "not pinned", "primary": "https://github.com/algorithmicsuperintelligence/openevolve", "reported": "Runnable AlphaEvolve-inspired population and evaluators; not exact AlphaEvolve reproduction", "compute": "Workload dependent", "lesson": "Use a reproducible static archive baseline"},
+    {"name": "RSI-Harness", "date": "2026-12", "primary": "https://syang2000.github.io/RSI-Harness/", "reported": "Dual-loop tuning; strongest-baseline interval includes zero", "compute": "Author token comparison only", "lesson": "Include evaluator and unsuccessful proposal cost"},
+    {"name": "RSI-Opt", "date": "2026-10", "primary": "https://arxiv.org/abs/2610.32026", "reported": "Five generations of optimizer changes under frozen meta/evaluator, varying transfer", "compute": "Normalized budget unknown", "lesson": "Meter outer-loop and proxy trials"},
+    {"name": "Recursive Harness Self-Improvement", "date": "2026-07", "primary": "https://arxiv.org/abs/2607.15524v1", "reported": "Prompt-level harness changes, 30 synthetic tasks, up to 60% reported inference cost saving", "compute": "Study-specific inference only", "lesson": "Test pairwise feedback as an ablation, not independent scoring"},
+    {"name": "AI Scientist v2", "date": "2025-04", "primary": "https://arxiv.org/abs/2504.08066", "reported": "Tree search and experimental paper workflow; author reports workshop review", "compute": "Comparable budget unknown", "lesson": "Review is not reproduction; retain failed and contradictory runs"},
+    {"name": "Microsoft Agent Governance Toolkit", "date": "2026-04", "primary": "https://opensource.microsoft.com/blog/2026/04/02/introducing-the-agent-governance-toolkit-open-source-runtime-security-for-ai-agents/", "reported": "Vendor-documented runtime policy and interposition", "compute": "Comparable runtime overhead unverified", "lesson": "Distinguish mediation and independent downstream evidence"},
+    {"name": "IBM ContextForge", "date": "not pinned", "primary": "https://github.com/IBM/mcp-context-forge", "reported": "Gateway and registry interfaces", "compute": "Comparable overhead unknown", "lesson": "Do not infer evidence completeness from gateway positioning"}
+  ]
+}

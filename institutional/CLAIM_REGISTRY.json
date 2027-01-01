@@ -1,0 +1,10 @@
+{
+  "schema": "firme.claim-registry.v1",
+  "claims": [
+    {"id": "CLAWX-MVP", "claim": "Content-addressed local registry, typed lineage and recovery", "maturity": "LOCALLY_TESTED", "location": "../tests/test_registry.py"},
+    {"id": "GOVERNANCE-D004", "claim": "Level 3 witnessed completion for one harmless operation", "maturity": "LOCAL_FIXTURE", "source": "96177ec2646212a0086517a0f6e4e6da0907088a", "limitation": "Shared administration; no Level 4"},
+    {"id": "CHECKPOINT-D005", "claim": "Offline verification of owner-controlled checkpoint and revocation fixtures", "maturity": "LOCAL_FIXTURE", "source": "496036fe06841e425b0c22d835351b7795b93f88", "limitation": "No independent clock or journal"},
+    {"id": "SCAN-23", "claim": "Owner-commissioned Scan 23 passed 7/7 on narrowed public-evidence scope", "maturity": "SCOPED_EXTERNAL_AUDIT", "limitation": "Not certification or independent replication"},
+    {"id": "KSR-81R-CLASS-D", "claim": "Signed external frozen-engine reproduction attestation on record", "maturity": "CLASS_D_ATTESTATION", "evidence": "https://zenodo.org/records/25246277", "limitation": "Self-declared independence and archival gap; not Class E"}
+  ]
+}

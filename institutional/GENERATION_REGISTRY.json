@@ -1,0 +1,9 @@
+{
+  "schema": "firme.generation-registry.v1",
+  "new_records": [],
+  "previous_summary": "https://github.com/cainstudio/cain-42-public-evidence/blob/488458870c2714f6744527b417150028716df292/evidence/2027-01-01-research-and-engineering.md",
+  "historical_examples": [
+    {"source": "fd016d5698b36ad704d6a4d5c28e931590156621", "trial": "D230-G3", "outcome": "REJECTED_NO_GAIN"},
+    {"source": "fd016d5698b36ad704d6a4d5c28e931590156621", "trial": "D230-G5", "outcome": "REJECTED_REGRESSION"}
+  ]
+}

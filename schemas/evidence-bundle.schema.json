@@ -1,0 +1,729 @@
+{
+  "$defs": {
+    "authorization": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "authorization"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {
+                "proposal": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "proposal"
+              ],
+              "type": "object"
+            },
+            "origin": {
+              "const": "cain42"
+            },
+            "outcome": {
+              "enum": [
+                "allow",
+                "deny"
+              ]
+            },
+            "schema": {
+              "const": "clawx.authorization.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    },
+    "evaluation": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "evaluation"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {
+                "execution_receipt": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "experiment": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "execution_receipt",
+                "experiment"
+              ],
+              "type": "object"
+            },
+            "origin": {
+              "const": "proofloop"
+            },
+            "outcome": {
+              "enum": [
+                "pass",
+                "fail",
+                "inconclusive"
+              ]
+            },
+            "schema": {
+              "const": "clawx.evaluation.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    },
+    "execution_receipt": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "execution_receipt"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {
+                "permit": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "permit"
+              ],
+              "type": "object"
+            },
+            "origin": {
+              "const": "mcpgate"
+            },
+            "outcome": {
+              "enum": [
+                "completed",
+                "failed"
+              ]
+            },
+            "schema": {
+              "const": "clawx.execution_receipt.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    },
+    "experiment": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "experiment"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {
+                "proposal": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "proposal"
+              ],
+              "type": "object"
+            },
+            "origin": {
+              "const": "rsix"
+            },
+            "outcome": {
+              "enum": [
+                "registered",
+                "failed"
+              ]
+            },
+            "schema": {
+              "const": "clawx.experiment.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    },
+    "generation": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "generation"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {
+                "evaluation": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "parent": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                "supersedes": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "evaluation"
+              ],
+              "type": "object"
+            },
+            "origin": {
+              "const": "rsix"
+            },
+            "outcome": {
+              "enum": [
+                "accepted",
+                "rejected",
+                "rolled-back"
+              ]
+            },
+            "schema": {
+              "const": "clawx.generation.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    },
+    "permit": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "permit"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {
+                "authorization": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "authorization"
+              ],
+              "type": "object"
+            },
+            "origin": {
+              "const": "mcpgate"
+            },
+            "outcome": {
+              "enum": [
+                "issued"
+              ]
+            },
+            "schema": {
+              "const": "clawx.permit.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    },
+    "proposal": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "proposal"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {},
+              "required": [],
+              "type": "object"
+            },
+            "origin": {
+              "const": "cain42"
+            },
+            "outcome": {
+              "enum": [
+                "recorded"
+              ]
+            },
+            "schema": {
+              "const": "clawx.proposal.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    },
+    "provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "provenance"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {
+                "execution_receipt": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "execution_receipt"
+              ],
+              "type": "object"
+            },
+            "origin": {
+              "const": "clawx"
+            },
+            "outcome": {
+              "enum": [
+                "recorded"
+              ]
+            },
+            "schema": {
+              "const": "clawx.provenance.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    },
+    "rejection": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "rejection"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {
+                "proposal": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "proposal"
+              ],
+              "type": "object"
+            },
+            "origin": {
+              "const": "cain42"
+            },
+            "outcome": {
+              "enum": [
+                "rejected"
+              ]
+            },
+            "schema": {
+              "const": "clawx.rejection.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    },
+    "verification": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "verification"
+            },
+            "links": {
+              "additionalProperties": false,
+              "properties": {
+                "evaluation": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "evaluation"
+              ],
+              "type": "object"
+            },
+            "origin": {
+              "const": "proofloop"
+            },
+            "outcome": {
+              "enum": [
+                "pass",
+                "fail"
+              ]
+            },
+            "schema": {
+              "const": "clawx.verification.v1"
+            },
+            "subject": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,95}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "schema",
+            "kind",
+            "origin",
+            "subject",
+            "outcome",
+            "artifact",
+            "links"
+          ],
+          "type": "object"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://github.com/cainstudio/clawx/blob/main/schemas/evidence-bundle.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "artifacts": {
+      "additionalProperties": {
+        "contentEncoding": "base64",
+        "type": "string"
+      },
+      "maxProperties": 512,
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "records": {
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/proposal"
+          },
+          {
+            "$ref": "#/$defs/authorization"
+          },
+          {
+            "$ref": "#/$defs/permit"
+          },
+          {
+            "$ref": "#/$defs/execution_receipt"
+          },
+          {
+            "$ref": "#/$defs/experiment"
+          },
+          {
+            "$ref": "#/$defs/evaluation"
+          },
+          {
+            "$ref": "#/$defs/provenance"
+          },
+          {
+            "$ref": "#/$defs/verification"
+          },
+          {
+            "$ref": "#/$defs/rejection"
+          },
+          {
+            "$ref": "#/$defs/generation"
+          }
+        ]
+      },
+      "maxItems": 512,
+      "minItems": 1,
+      "type": "array"
+    },
+    "schema": {
+      "const": "clawx.bundle.v1"
+    },
+    "sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema",
+    "sha256",
+    "records",
+    "artifacts"
+  ],
+  "type": "object"
+}

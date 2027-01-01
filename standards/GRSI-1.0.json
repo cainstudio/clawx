@@ -1,0 +1,21 @@
+{
+  "schema": "firme.grsi.criteria.v1",
+  "standard": "GRSI-1.0",
+  "status": "draft",
+  "levels": {
+    "L0": "canonical records and artifact digest consistency; C0 and partial C4",
+    "L1": "locally exercised governed fixture; C0-C4 locally tested without independent custody",
+    "L2": "independently administered execution, evaluator and evidence custody; all C0-C7 independently demonstrated",
+    "L3": "external adoption and independent fresh-holdout reproduction in addition to L2"
+  },
+  "criteria": {
+    "C0": "Versioned identifiers, roles, canonical proposal and complete references",
+    "C1": "Independent issuer, scoped expiring permit and denial by default",
+    "C2": "Execution boundary, observed dispatch and result, durable replay controls",
+    "C3": "Frozen criteria, independent evaluation, matched compute and uncertainty",
+    "C4": "Content digests, completeness, offline verification and reproducible export",
+    "C5": "Independent trust distribution, rotation, revocation and recovered history",
+    "C6": "Parent lineage, rollback, negative results and contradictions preserved",
+    "C7": "Independent assessment, reproducible fresh holdouts and published limitations"
+  }
+}
