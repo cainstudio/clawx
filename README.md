@@ -46,3 +46,7 @@ AGI and sustained second-order RSI are not established. RSI is experimental.
 Class E independent scientific replication remains open. Directive 004 and
 005 governance evidence remains Level 3, not Level 4; D6, D7-R1 and D8
 block new RSI-X candidate execution.
+
+## CAIN-42 evidence provenance
+
+See the [D016–D021 registry example](docs/d016-d021-evidence-registry.md) for digest separation, public projections and preservation of failed gates. ClawX is a prototype, not an independent auditor or production trust service.
